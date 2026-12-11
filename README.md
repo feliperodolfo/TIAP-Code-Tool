@@ -3,7 +3,7 @@
 Tooling for **Siemens TIA Portal** (`.zap*` / `.ap*`) combining headless extraction/import via **TIA Portal Openness (`tiap-export.exe`)** with a **100% offline** **VS Code / Antigravity IDE** workflow for reading, AI analysis, SimaticML XML summarization, validation, and normalization before returning changes to TIA Portal.
 
 - **Author:** F. Leitão
-- **Version:** `0.1.0`
+- **Version:** `0.1.2`
 
 ---
 
@@ -22,7 +22,7 @@ Tooling for **Siemens TIA Portal** (`.zap*` / `.ap*`) combining headless extract
 ## How to Use
 
 ### 1. Download the Extractor (`tiap-export.exe`) & PDF Manuals
-- Download **`TIAP-Code-Tool-Extractor-v0.1.0.zip`** (containing `tiap-export.exe` + English & Portuguese PDF manuals with step-by-step screenshots) from **GitHub Releases**:
+- Download **`TIAP-Code-Tool-Extractor-v0.1.2.zip`** (containing `tiap-export.exe` + English & Portuguese PDF manuals with step-by-step screenshots) from **GitHub Releases**:
   - https://github.com/feliperodolfo/TIAP-Code-Tool/releases
 - **Standalone GUI (on TIA VM):** double-click `tiap-export.exe`, select your `.zap*` or `.ap*` file, pick blocks to export, or use the **Import** tab to send `04_to_tia/` back to TIA Portal.
 - **VS Code / Antigravity integration (optional):** set `tiapCodeTool.extractorPath` in extension Settings to trigger extraction directly from `.zap*`/`.ap*` files in the Explorer.
